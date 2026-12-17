@@ -1,0 +1,7 @@
+errors.gc:1:3: error: unexpected character near '@'
+errors.gc:2:1: error: malformed exponent: expected digits after 'e' near '1.5e'
+errors.gc:3:1: error: invalid suffix on number near '12abc'
+errors.gc:4:3: error: unexpected '&' (did you mean '&&'?) near '&'
+errors.gc:5:3: error: unexpected '|' (did you mean '||'?) near '|'
+errors.gc:6:1: error: int literal out of range near '9223372036854775808'
+errors.gc:7:1: error: unterminated block comment near '/* never closed'

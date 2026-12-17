@@ -1,0 +1,7 @@
+a // line comment
+/* block
+   comment */ b
+c /* a /* b */ d
+/**/e/***/f
+g // comment at end without newline
+g // no newline at end
